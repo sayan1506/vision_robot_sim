@@ -1,0 +1,57 @@
+<?xml-model
+href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"
+?>
+<package format="3">
+<name>vision_robot_sim</name>
+<version>1.0.0</version>
+<description>
+ROS 2 Jazzy + Gazebo Harmonic simulation of a vision-controlled differential-drive mobile robot. Replicates a distributed Jetson Nano (OpenCV HSV detection) + Raspberry Pi (motor control) hardware setup entirely in simulation.
+</description>
+<maintainer email="you@example.com">Your Name</maintainer>
+<license>Apache-2.0</license>
+<!--
+ ── Build tool ──────────────────────────────────────────────── 
+-->
+<buildtool_depend>ament_python</buildtool_depend>
+<!--
+ ── Core ROS 2 runtime ──────────────────────────────────────── 
+-->
+<depend>rclpy</depend>
+<!--
+ ── Message / service types ─────────────────────────────────── 
+-->
+<depend>std_msgs</depend>
+<depend>sensor_msgs</depend>
+<depend>geometry_msgs</depend>
+<depend>nav_msgs</depend>
+<!--
+ ── Image transport & OpenCV bridge ─────────────────────────── 
+-->
+<depend>cv_bridge</depend>
+<!--
+ ── Gazebo Harmonic / ros_gz packages ────────────────────────── 
+-->
+<depend>ros_gz_sim</depend>
+<depend>ros_gz_bridge</depend>
+<!--
+ ── Launch infrastructure ───────────────────────────────────── 
+-->
+<depend>launch</depend>
+<depend>launch_ros</depend>
+<!--
+ ── Python system packages (listed for documentation) ────────── 
+-->
+<!--
+ opencv-python, numpy — installed via pip or apt, not ament    
+-->
+<!--
+ ── Test dependencies ────────────────────────────────────────── 
+-->
+<test_depend>ament_copyright</test_depend>
+<test_depend>ament_flake8</test_depend>
+<test_depend>ament_pep257</test_depend>
+<test_depend>python3-pytest</test_depend>
+<export>
+<build_type>ament_python</build_type>
+</export>
+</package>
